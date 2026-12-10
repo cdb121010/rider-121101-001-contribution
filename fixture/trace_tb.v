@@ -14,7 +14,7 @@ module trace_tb;
         for(index=0;index<32;index=index+1) begin
             address=index;
             #1;
-            if(word[39:32] != 0) begin
+            if(word[47:40] != 0) begin
                 repeat(word[63:56]) @(posedge clk);
                 reset=(word[47:40]==7);
                 $display("INPUT index=%0d time=%0t reset=%b type=%0d A=%0d B=%0d",
